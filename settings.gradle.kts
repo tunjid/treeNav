@@ -20,10 +20,6 @@ pluginManagement {
         google()
         mavenCentral()
         gradlePluginPortal()
-        maven("https://maven.pkg.jetbrains.space/public/p/compose/dev")
-        maven {
-            url = uri("https://androidx.dev/snapshots/builds/13407944/artifacts/repository")
-        }
     }
 }
 
@@ -33,10 +29,6 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
-        maven("https://maven.pkg.jetbrains.space/public/p/compose/dev")
-        maven {
-            url = uri("https://androidx.dev/snapshots/builds/13407944/artifacts/repository")
-        }
     }
 }
 
